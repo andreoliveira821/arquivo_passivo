@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/legados/*
+!data/legados/.gitkeep
+backups/*
+!backups/.gitkeep
+data/
+backups/
+__pycache__/
+*.pyc
+.venv/
+.env
